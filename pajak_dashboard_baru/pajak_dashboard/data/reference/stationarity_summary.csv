@@ -1,0 +1,6 @@
+series,ADF_stat,ADF_p,KPSS_stat,KPSS_p,Kesimpulan
+Level — tanpa trend deterministik,0.4695,0.9839,0.6704,0.0162,TIDAK STASIONER (kedua uji sepakat) -> perlu differencing/transformasi.
+Level — dengan trend deterministik,-3.3934,0.0523,0.0921,0.1,"Ambigu: KPSS stasioner, ADF tidak -> kemungkinan *trend-stationary*; coba detrending."
+Log(Level),-3.4762,0.042,0.11,0.1,STASIONER (kedua uji sepakat).
+Diff ke-1 (d=1),-3.4166,0.0104,0.0637,0.1,STASIONER (kedua uji sepakat).
+Diff ke-1 dari Log (≈ growth rate),-4.2696,0.0005,0.0761,0.1,STASIONER (kedua uji sepakat).
